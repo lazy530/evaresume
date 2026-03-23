@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>李卓颖 - 个人简历 / Resume</title>
+  <style>
+    body { font-family: 'Segoe UI', 'PingFang SC', Arial, sans-serif; background: #f9f9f9; max-width: 900px; margin: 32px auto; color: #233; }
+    .main-card { background: #fff; box-shadow: 0 7px 20px #ccc7; border-radius: 14px; padding: 40px 38px 24px 38px; }
+    .header { display: flex; align-items: center; border-bottom: 3px solid #8b2635; padding-bottom: 18px; margin-bottom: 24px;}
+    .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; background: #eee; flex-shrink: 0; }
+    .basic-info { margin-left: 32px; }
+    .basic-info h2 { margin: 0; font-size: 2.1em; letter-spacing: 2px;  }
+    .basic-info .sub { font-weight: 500; font-size: 1.03em; color: #7b7b7b; margin-top: 6px; }
+    .contact, .position { margin-top: 14px; font-size: 1em; }
+    .contact span, .position span { display: block; margin-bottom: 2px; color: #894056; }
+    .lang-switch {float:right; color:#8b2635; font-weight:500;letter-spacing:1.5px; cursor:pointer;}
+    .section { margin-bottom: 35px; border-radius: 6px; background: #f7f1f4; box-shadow: 0 2px 5px #ecd5e094;}
+    .section-title { font-size: 1.24em; color: #8b2635; font-weight: bold; padding: 14px 18px; cursor:pointer; user-select:none; position:relative;}
+    .section-title::after { content: "▼"; font-size: 0.83em; margin-left:10px; color: #a55;}
+    .section-content { display: none; padding: 14px 28px 15px 28px; font-size: 1.03em; line-height:1.8; }
+    .section.open .section-content { display: block; }
+    .section.open .section-title::after { content: "▲"; }
+    .zh, .en { display:none; }
+    .tag { display: inline-block; font-size: 0.93em; background: #eee; color: #8b2635; border-radius: 4px; padding:0 7px; margin-right:7px; }
+    ul { padding-left: 22px; margin-bottom: 0;}
+    li { margin-bottom: 6px;}
+    @media (max-width: 600px) {
+      .main-card {padding: 14px;}
+      .header {flex-direction:column; text-align:center;}
+      .basic-info {margin-left:0; margin-top:16px;}
+    }
+  </style>
+  <script>
+    function toggleSection(index) {
+      const sections = document.getElementsByClassName("section");
+      sections[index].classList.toggle("open");
+    }
+    function switchLang(lang) {
+      document.querySelectorAll('.zh, .en').forEach(el => { el.style.display = 'none'; });
+      document.querySelectorAll('.' + lang).forEach(el => { el.style.display = 'block'; });
+    }
+    window.onload = function() { 
+      switchLang('zh');
+      document.querySelectorAll('.section').forEach(s => s.classList.add('open'));
+    };
+  </script>
+</head>
+<body>
+<div class="main-card">
+  <div>
+    <span class="lang-switch" onclick="switchLang('zh')">中文</span> |
+    <span class="lang-switch" onclick="switchLang('en')">English</span>
+  </div>
+  <!-- 顶部 头像+信息 -->
+  <div class="header">
+    <img class="avatar" src="avatar.jpg" alt="avatar">
+    <div class="basic-info">
+      <h2>李卓颖</h2>
+      <div class="sub zh">女｜19岁</div>
+      <div class="sub en">Female | 19 years old</div>
+      <div class="contact zh">
+        <span>电话：18721120977</span>
+        <span>微信号：Eva-15657301877</span>
+        <span>邮箱：3400677648@qq.com</span>
+      </div>
+      <div class="contact en">
+        <span>Phone: 18721120977</span>
+        <span>WeChat: Eva-15657301877</span>
+        <span>Email: 3400677648@qq.com</span>
+      </div>
+      <div class="position zh"><b>求职信息</b>｜期望城市：上海</div>
+      <div class="position en"><b>Job Target</b>｜Preferred City: Shanghai</div>
+    </div>
+  </div>
+  <!-- 个人优势 -->
+  <div class="section">
+    <div class="section-title" onclick="toggleSection(0);">个人优势 / Advantages</div>
+    <div class="section-content">
+      <div class="zh">
+        <ul>
+          <li>作为华东政法大学的一名大二学生，保持着优异的学术表现，GPA高达80%以上。</li>
+          <li>拥有家教兼职和审计实习工作经验，展现了良好的责任感和抗压能力。</li>
+          <li>具备出色的学习能力和适应性，能够快速掌握新知识。</li>
+          <li>熟练掌握 Excel、Word、PPT 和 Python 等办公软件，尤其精于 Python 应用能力在必修课程中获得满绩。</li>
+          <li>具有积极主动的工作态度，不怕困难，愿意接受挑战。</li>
+          <li>展现出良好的沟通技巧和团队合作精神，能够与他人有效协作。</li>
+          <li>对未来职业发展充满憧憬，渴望通过实习机会进一步提升个人能力和职业素养。</li>
+        </ul>
+      </div>
+      <div class="en">
+        <ul>
+          <li>As a sophomore at East China University of Political Science and Law, I have maintained excellent academic performance (GPA above 80%).</li>
+          <li>With experience as a private tutor and in audit internships, I have demonstrated strong responsibility and stress resilience.</li>
+          <li>Outstanding learning ability and adaptability, able to master new knowledge quickly.</li>
+          <li>Proficient in Excel, Word, PPT, and Python (full score in compulsory Python course).</li>
+          <li>Proactive work attitude, not afraid of challenges, and willing to face difficulties head-on.</li>
+          <li>Excellent communication and teamwork skills; able to collaborate effectively with others.</li>
+          <li>Passionate about future career development and eager to enhance personal and professional abilities through internship opportunities.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- 教育经历 -->
+  <div class="section">
+    <div class="section-title" onclick="toggleSection(1);">教育经历 / Education</div>
+    <div class="section-content">
+      <div class="zh"><span class="tag">华东政法大学</span> 本科（2024–2028）<br>
+        专业：经济学类<br>
+        <ul>
+          <li>职务：班级学代表，致力于共通老师与学生，学校与学生之间的交流互动。</li>
+          <li>作为社团行政部负责人，完成了招聘和学术培训等任务。</li>
+        </ul>
+      </div>
+      <div class="en"><span class="tag">East China University of Political Science and Law</span> Bachelor (2024–2028)<br>
+        Major: Economics<br>
+        <ul>
+          <li>Role: Class representative, dedicated to facilitating communication between teachers and students, and between the university and students.</li>
+          <li>Served as administrative officer in student club, responsible for recruitment and training tasks.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- 实习经历 -->
+  <div class="section">
+    <div class="section-title" onclick="toggleSection(2);">实习经历 / Internship Experience</div>
+    <div class="section-content">
+      <div class="zh">
+        <div><b>普华永道中天会计师事务所（特殊普通合伙）｜审计</b><br>2025.07–2025.08</div>
+        <ul>
+          <li>在我的首次职业实习中，积极投身并协助师奶团队完成了全面的审计任务，通过这一经历，不仅加强了我对审计流程的理解，还积累了大量数据数据的数据化分析工作，从而确保了审计报告的准确性和完整性。</li>
+        </ul>
+        <div><b>国泰海通（上海）｜财管部实习生</b><br>2026.01.10–2026.02.09</div>
+        <ul>
+          <li>在财管部实习期间，工作态度认真严谨，圆满完成领导安排的各项文档整理、数据分析与协助申报资料准备等任务，受到上级一致好评，并获得优秀实习生评价。</li>
+        </ul>
+      </div>
+      <div class="en">
+        <div><b>PwC Zhongtian LLP (Special General Partnership) ｜Audit</b><br>2025.07–2025.08</div>
+        <ul>
+          <li>Actively participated and assisted the team in completing comprehensive audit projects. This experience enhanced my understanding of audit procedures and data analysis, ensuring accuracy and completeness of audit reports.</li>
+        </ul>
+        <div><b>Guotai Haitong (Shanghai) ｜Financial Management Department Intern</b><br>2026.01.10–2026.02.09</div>
+        <ul>
+          <li>During my internship in the Financial Management Department, I showed a rigorous and diligent attitude, successfully completed various tasks, such as document sorting, data analysis, and assisting in the preparation of application materials. My performance was highly praised by my supervisors, and I was rated as an excellent intern.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <!-- 志愿者经历 -->
+  <div class="section">
+    <div class="section-title" onclick="toggleSection(3);">志愿者经历 / Volunteer Experience</div>
+    <div class="section-content">
+      <div class="zh">
+        <b>巴金图书馆｜32小时</b> 2024.10–至今<br>
+        馆内巴金先生的文学成就、精神风范、传播奉献的人生理念，为有志于服务社会、奉献社会的各界人士提供一个学习巴金精神、研究现代作家、了解和宣传中国现代文学的平台。我在其中学习到了许多，也帮助他人了解到了这份精神和情怀。
+      </div>
+      <div class="en">
+        <b>Ba Jin Library｜32 hours</b> 2024.10–Present<br>
+        The library introduces the literary achievements, spirit, and philanthropic values of Mr. Ba Jin. It provides a platform for people committed to social service to learn Ba Jin’s spirit, research on modern writers, and promote contemporary Chinese literature. Through this work, I have gained a lot and helped others to understand these values and emotions.
+      </div>
+    </div>
+  </div>
+  <!-- 社团经历 -->
+  <div class="section">
+    <div class="section-title" onclick="toggleSection(4);">社团经历 / Association Experience</div>
+    <div class="section-content">
+      <div class="zh">
+        <b>模拟联合国社团｜行政部负责人</b> 2024.09–<=br>
+        <ul>
+          <li>作为行政部负责人参与与筹新、学术培训等工作。</li>
+          <li>代表学校参与多次校级模拟联合国大会。<br>例如：第九届上海高校模拟联合国大会、华东政法大学校内模拟联合国大会。 </li>
+          <li>荣誉称号：第九届模拟联合国大会最佳代表。</li>
+        </ul>
+      </div>
+      <div class="en">
+        <b>Model United Nations Association｜Admin Head</b> 2024.09–<=br>
+        <ul>
+          <li>Served as the head of administration, involved in recruitment and academic training for the association.</li>
+          <li>Represented the university in many Model United Nations conferences.<br>For example: the 9th Shanghai University Model United Nations Conference, the internal conference of ECUPL Model UN Association, etc.</li>
+          <li>Honors: Best Delegate at the 9th Model UN Conference.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
